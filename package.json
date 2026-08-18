@@ -1,0 +1,23 @@
+{
+  "name": "code-foundations",
+  "version": "1.0.0",
+  "description": "Zero-to-One Problem Solving & System Foundations Lab (Anti-Vibe Coding Gym)",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:01": "vitest run src/level-01-logic-warmup/01-reverse-string",
+    "test:02": "vitest run src/level-01-logic-warmup/02-palindrome-check",
+    "test:03": "vitest run src/level-01-logic-warmup/03-fizzbuzz-custom",
+    "test:04": "vitest run src/level-01-logic-warmup/04-frequency-counter",
+    "test:05": "vitest run src/level-01-logic-warmup/05-matching-brackets"
+  },
+  "keywords": ["problem-solving", "tdd", "algorithms", "data-structures", "typescript"],
+  "author": "Habbanma",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "typescript": "^5.3.3",
+    "vitest": "^1.2.0"
+  }
+}
